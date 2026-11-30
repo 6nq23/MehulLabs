@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Theme Editor Not Loading? Isolate It"
 description: "Shopify theme editor not loading? Isolate browser, theme, template, app, and code failures with safe comparisons before touching the live store."
 publishedOn: "2026-11-29"
-updatedOn: "2026-11-29"
+updatedOn: "2026-11-30"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-theme-editor-not-loading/theme-editor-isolation-hero.svg"
@@ -79,6 +79,8 @@ The grid is an illustrative diagnostic method, not a Shopify guarantee. Keep the
 If the fault follows one theme, review the most recent theme change before older code. Shopify's [code editor documentation](https://help.shopify.com/en/manual/online-store/themes/customizing-themes/edit-code/edit-theme-code) says Timeline can restore an available previous version of one existing file, but it does not restore an entire theme or recover deleted files. Copy current contents before restoring anything you may need.
 
 If the fault follows an app, preserve its settings and contact the developer with the exact failing theme, template, and reproduction path. If a third-party theme fails while a clean Shopify theme passes, send the same packet to the theme developer.
+
+When the editor works but the published header still loses navigation, use the [Shopify menu visibility diagnostic](/blog/shopify-menu-not-showing) to trace the menu record, header assignment, nesting, and app ownership before changing theme code.
 
 Escalate to Shopify when a supported clean browser, another connection, and a clean theme all reproduce the failure. Include the store domain, timestamp with timezone, editor URL, theme ID or name, template, selected resource, screenshot, browser version, console errors, network failures, and every control that passed or failed.
 
