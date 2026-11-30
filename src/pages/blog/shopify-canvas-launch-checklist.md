@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Canvas: 8 Tests Before You Publish"
 description: "Shopify Canvas is early access. Use this 8-step checklist to test theme fit, apps, mobile, accessibility, checkout, analytics and rollback before launch."
 publishedOn: "2026-10-12"
-updatedOn: "2026-10-26"
+updatedOn: "2026-11-29"
 category: "Shopify conversion"
 author: "Mehul"
 readTime: "7 min read"
@@ -51,7 +51,7 @@ Shopify's [Canvas requirements](https://help.shopify.com/en/manual/online-store/
 | Is theme portability required? | Shopify theme history is sufficient | Policy requires downloadable edited theme files |
 | Are rollouts active? | The release owner has checked their status | Publishing could remove planned theme changes |
 
-Duplicated themes do not sync. Name one source of truth before quality assurance starts.
+Duplicated themes do not sync. Name one source of truth before quality assurance starts. If the standard editor fails before Canvas work begins, use the [Shopify theme editor loading diagnostic](/blog/shopify-theme-editor-not-loading) before changing the draft.
 
 <!-- [UNIQUE INSIGHT] -->
 <aside class="blog-callout">

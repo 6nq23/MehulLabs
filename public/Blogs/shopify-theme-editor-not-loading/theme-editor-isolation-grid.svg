@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Theme editor four-part isolation grid</title>
+  <desc id="desc">A diagnostic flow compares environment, theme, page context, and outcome to assign the next repair owner.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <style>
+    text { font-family: Inter, Arial, sans-serif; fill: #131313; }
+    .heading { font-size: 52px; font-weight: 800; }
+    .label { font-size: 25px; font-weight: 700; }
+    .small { font-size: 22px; fill: #707178; }
+    .white { fill: #f6f5f1; }
+  </style>
+  <text x="100" y="105" class="heading">Four comparisons, one repair owner</text>
+  <text x="100" y="155" class="small">An illustrative diagnostic grid for a Shopify theme editor that stalls or shows a blank preview.</text>
+  <rect x="100" y="220" width="1400" height="90" rx="18" fill="#131313"/>
+  <text x="250" y="276" class="label white" text-anchor="middle">Environment</text>
+  <text x="560" y="276" class="label white" text-anchor="middle">Theme</text>
+  <text x="890" y="276" class="label white" text-anchor="middle">Page context</text>
+  <text x="1280" y="276" class="label white" text-anchor="middle">Next owner</text>
+  <rect x="100" y="335" width="1400" height="105" rx="18" fill="#facc15"/>
+  <text x="250" y="400" class="label" text-anchor="middle">Clean</text>
+  <text x="560" y="400" class="label" text-anchor="middle">Clean</text>
+  <text x="890" y="400" class="label" text-anchor="middle">Simple</text>
+  <text x="1280" y="385" class="label" text-anchor="middle">Shopify</text>
+  <text x="1280" y="420" class="small" text-anchor="middle">if failure repeats</text>
+  <rect x="100" y="465" width="1400" height="105" rx="18" fill="#131313"/>
+  <text x="250" y="530" class="label white" text-anchor="middle">Clean</text>
+  <text x="560" y="530" class="label white" text-anchor="middle">Customized</text>
+  <text x="890" y="530" class="label white" text-anchor="middle">Simple</text>
+  <text x="1280" y="515" class="label white" text-anchor="middle">Theme or app</text>
+  <text x="1280" y="550" class="small white" text-anchor="middle">theme-wide code</text>
+  <rect x="100" y="595" width="1400" height="105" rx="18" fill="#facc15"/>
+  <text x="250" y="660" class="label" text-anchor="middle">Clean</text>
+  <text x="560" y="660" class="label" text-anchor="middle">Customized</text>
+  <text x="890" y="660" class="label" text-anchor="middle">Affected</text>
+  <text x="1280" y="645" class="label" text-anchor="middle">Template owner</text>
+  <text x="1280" y="680" class="small" text-anchor="middle">section or resource</text>
+  <rect x="100" y="725" width="1400" height="105" rx="18" fill="#131313"/>
+  <text x="250" y="790" class="label white" text-anchor="middle">Original</text>
+  <text x="560" y="790" class="label white" text-anchor="middle">Clean</text>
+  <text x="890" y="790" class="label white" text-anchor="middle">Simple</text>
+  <text x="1280" y="775" class="label white" text-anchor="middle">Local environment</text>
+  <text x="1280" y="810" class="small white" text-anchor="middle">browser or network</text>
+</svg>
