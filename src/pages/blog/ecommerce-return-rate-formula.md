@@ -4,7 +4,7 @@ draft: false
 title: "Ecommerce Return Rate Formula: A Worked Example"
 description: "Use the ecommerce return rate formula correctly across orders, units, and revenue, with a worked example and a cohort method that avoids timing errors."
 publishedOn: "2026-11-03"
-updatedOn: "2026-11-14"
+updatedOn: "2026-12-01"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/ecommerce-return-rate-formula/ecommerce-return-rate-formula-hero.svg"
@@ -65,7 +65,7 @@ Keep the raw fields needed to reconstruct every result. Record the order date, r
 
 Then publish the metric label in full. “Unit return rate for purchase cohorts, measured after the applicable return window” is harder to misread than “returns: 12%,” where the illustrative percentage hides the unit, timing, and eligibility rules.
 
-Pair the operational rate with retained margin, reverse-shipping cost, inspection cost, and recovery value. The [unit economics calculator](/tools/unit-economics) helps keep a falling return percentage from masking a more expensive return path. A stricter policy can change who is eligible without fixing product information, quality, sizing, packaging, or delivery.
+Pair the operational rate with retained margin, reverse-shipping cost, inspection cost, and recovery value. Inspection and recovery figures also help answer [whether you can charge a restocking fee](/blog/can-you-charge-restocking-fee) that matches your real handling cost. The [unit economics calculator](/tools/unit-economics) helps keep a falling return percentage from masking a more expensive return path. A stricter policy can change who is eligible without fixing product information, quality, sizing, packaging, or delivery.
 
 ## Market rules belong in the comparison
 
