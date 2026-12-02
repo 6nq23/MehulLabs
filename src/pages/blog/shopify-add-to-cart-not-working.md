@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Add to Cart Button Not Working? Fix It"
 description: "Fix a Shopify add to cart button not working by tracing browser, variant, product form, cart request, app and theme failures in the right order."
 publishedOn: "2026-11-19"
-updatedOn: "2026-11-24"
+updatedOn: "2026-12-02"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-add-to-cart-not-working/add-to-cart-failure-hero.svg"
@@ -89,7 +89,7 @@ Re-test the fix on a phone and desktop, as a guest and signed-in customer, and i
 
 International storefronts add failure points. Confirm locale-aware cart URLs, translated option values, active market publication, currency display, and right-to-left layouts where relevant. Cash on delivery usually belongs later in checkout, but any app that changes purchase controls still belongs in the regression test.
 
-The fix is ready only when the correct variant enters the cart, the visible cart updates, the shopper receives an error when the action is rejected, and repeated clicks do not create duplicate lines. For a wider storefront review, use the [Shopify conversion audit checklist](/guides/shopify-conversion-audit-checklist).
+The fix is ready only when the correct variant enters the cart, the visible cart updates, the shopper receives an error when the action is rejected, and repeated clicks do not create duplicate lines. For a wider storefront review, use the [Shopify conversion audit checklist](/guides/shopify-conversion-audit-checklist). If the button works but carts still do not become orders, [read the funnel stage by stage when Shopify shows add-to-carts but no sales](/blog/shopify-add-to-cart-no-sales).
 
 <section class="blog-cta">
   <h2>Trace the broken purchase path before replacing code</h2>
