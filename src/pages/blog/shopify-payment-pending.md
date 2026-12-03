@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Payment Pending: Ship, Wait, or Escalate?"
 description: "Shopify payment pending? Separate order, payout, and bank-charge states, then use the right evidence to decide whether to wait, ship, or escalate."
 publishedOn: "2026-11-08"
-updatedOn: "2026-11-08"
+updatedOn: "2026-12-03"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-payment-pending/shopify-payment-pending-hero.svg"
@@ -37,7 +37,7 @@ Open the affected order and record the payment method, payment status, gateway m
 
 For alternative providers, Shopify's [pending payments page](https://help.shopify.com/en/manual/fulfillment/managing-orders/payments/pending-payments) says processing can take several days and the expiry is typically a week, although the provider sets the actual deadline. Shopify might also block edits, cancellation, manual collection, restocking, or marking the order paid while the provider is processing it.
 
-Use the provider's transaction ID to match the same order on both sides. If the provider reports success but Shopify remains pending, preserve the evidence and contact that provider before changing the Shopify status. If the pending payment expires, confirm that no money was received before asking the customer to pay again.
+Use the provider's transaction ID to match the same order on both sides. If the provider reports success but Shopify remains pending, preserve the evidence and contact that provider before changing the Shopify status. If the pending payment expires, confirm that no money was received before asking the customer to pay again. If the payment cleared but the order carries a medium or high fraud flag, use the [Shopify high risk order decision rule](/blog/shopify-high-risk-order) before you fulfil it.
 
 Do not fulfil just because the button is available. Shopify explicitly recommends waiting until the payment status is **Paid** to ensure the merchant gets paid. A system permission is not an operating rule.
 
