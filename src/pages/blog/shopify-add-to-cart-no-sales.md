@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Add to Cart but No Sales? Read the Funnel"
 description: "Shopify add to cart but no sales? Split the funnel into three stages, find the weakest handoff with a worked example, and apply the right fix first."
 publishedOn: "2026-12-02"
-updatedOn: "2026-12-02"
+updatedOn: "2026-12-04"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-add-to-cart-no-sales/funnel-leak-hero.svg"
@@ -50,7 +50,7 @@ The rule: compare each stage against your own trailing weeks, then split by devi
 
 A low sessions-to-cart rate is a product page problem, or a traffic problem. If paid campaigns send cold, mismatched visitors, no page will fix it. Check the ad-to-page match first: does the offer, price and product in the ad appear above the fold?
 
-Then check the page itself. Is the price visible without scrolling on a phone? Do shoppers see delivery time, returns terms and a clear variant picker? If shoppers cannot add at all, you have a bug, not a persuasion problem, so work through [the add-to-cart button troubleshooting guide](/blog/shopify-add-to-cart-not-working). Place a test purchase on a real phone before you touch copy.
+Then check the page itself. Is the price visible without scrolling on a phone? Do shoppers see delivery time, returns terms and a clear variant picker? If shoppers cannot add at all, you have a bug, not a persuasion problem, so work through [the add-to-cart button troubleshooting guide](/blog/shopify-add-to-cart-not-working). Place a test purchase on a real phone before you touch copy. Also confirm your proof is actually visible: if the reviews box is blank, the [Shopify reviews not showing guide](/blog/shopify-reviews-not-showing) walks through the fixes.
 
 ## Stage two: carts do not turn into checkouts
 
