@@ -4,7 +4,7 @@ draft: false
 title: "Unit Economics: A Guide to Profitable Growth"
 description: "Learn how to calculate unit economics across 5 markets, model contribution margin and CAC, and see whether every sale creates profitable, scalable growth."
 publishedOn: "2026-09-12"
-updatedOn: "2026-10-19"
+updatedOn: "2026-12-05"
 category: "Ecommerce profit & finance"
 author: "Mehul"
 readTime: "12 min read"
@@ -167,7 +167,7 @@ First-order contribution after CAC =
 contribution before acquisition - CAC
 ```
 
-A negative first order may still be intentional. Repeat purchases or renewals can recover it. That argument must come from observed cohort behaviour, not an optimistic spreadsheet.
+A negative first order may still be intentional. Repeat purchases or renewals can recover it. That argument must come from observed cohort behaviour, not an optimistic spreadsheet. Be careful with the headline repeat figure too: [Shopify returning customer rate](/blog/shopify-returning-customer-rate) can rise simply because fewer new customers bought.
 
 ### 5. Return and RTO drag
 
